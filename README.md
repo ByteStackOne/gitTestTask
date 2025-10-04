@@ -7,3 +7,7 @@
 -[] I love algorithms but i hate maths.
 -[] Upskilling in right direction.
 
+-[] Kalaiselvi G
+-[] I love to imagine scenarios in my mind.
+-[] Going well
+
